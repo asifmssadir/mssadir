@@ -76,16 +76,4 @@
   /* ---- Footer year ---- */
   var y = document.querySelector('[data-year]');
   if (y) y.textContent = new Date().getFullYear();
-
-  /* ---- Contact form (front-end only demo) ---- */
-  var form = document.querySelector('#quote-form');
-  if (form) {
-    form.addEventListener('submit', function (ev) {
-      ev.preventDefault();
-      var ok = form.querySelector('.form-success');
-      if (ok) ok.style.display = 'block';
-      form.reset();
-      if (ok) ok.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
-    });
-  }
 })();
